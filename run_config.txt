@@ -1,0 +1,1 @@
+mode=hybrid module=ot_hybrid seed=42 epochs=80 batch=4096 smoke_rows=0 epsilon=0.1 iterations=20 protein=pooled
